@@ -1,0 +1,30 @@
+* {
+    color: rgb(72, 24, 24);
+}
+
+p{
+    color: rgb(235, 77, 5);
+}
+h1{
+    color: brown;
+}
+span{
+    color: blue;
+}
+a,li{
+    color: rgb(4, 212, 21);
+}
+li{
+    color: rgb(22, 7, 237);
+}
+.Hello{
+    color: rgb(255, 0, 0);
+}
+#nikhil{
+    color:chartreuse;
+    background-color: snow;
+}
+.Hello2 {
+    color: rgb(240, 236, 236);
+     background-color: rgb(101, 101, 7);
+    }

@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Happy Birthday, Nikhil! 🎂</title>
+
+<style>
+    * { box-sizing: border-box; }
+
+:root {
+      color-scheme: dark;
+      --gold: #ffd788;
+      --muted: #ccc4db;
+    }
+
+body {
+      margin: 0;
+      background:
+        radial-gradient(ellipse at top left, #452664, transparent 55%),
+        radial-gradient(ellipse at bottom right, #183e50, transparent 55%),
+        #100f1b;
+      color: #fff;
+      font-family: system-ui, sans-serif;
+      min-height: 100vh;
+    }
+
+main {
+      width: min(1100px, 92%);
+      margin: auto;
+    }
+
+.hero {
+      padding: 65px 0 45px;
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      align-items: center;
+      gap: 55px;
+    }
+
+.eyebrow {
+      color: var(--gold);
+      font-size: .78rem;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+    }
+
+h1 {
+      font-size: clamp(3rem, 7vw, 6rem);
+      line-height: 1.04;
+      letter-spacing: -3px;
+      margin: 22px 0;
+    }
+
+h1 span {
+      display: block;
+      background: linear-gradient(90deg, #ffd788, #ff9eaf);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+.intro {
+      color: var(--muted);
+      font-size: 1.1rem;
+      line-height: 1.85;
+      max-width: 480px;
+    }
+
+.portrait {
+      position: relative;
+      padding: 12px;
+      border-radius: 180px 180px 28px 28px;
+      background: linear-gradient(135deg, #ffd788, #ae80d7, #73cfc8);
+      box-shadow: 0 25px 80px #0006;
+      transform: rotate(3deg);
+    }
+
+.portrait img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      object-fit: cover;
+      border-radius: 170px 170px 20px 20px;
+    }
+
+.badge {
+      position: absolute;
+      bottom: 30px;
+      left: -20px;
+      background: #fff3db;
+      color: #322044;
+      padding: 14px 22px;
+      border-radius: 16px;
+      font-weight: 800;
+      transform: rotate(-6deg);
+      box-shadow: 0 8px 25px #0003;
+    }
+
+button {
+      font: inherit;
+      cursor: pointer;
+    }
+
+.celebrate {
+      border: 0;
+      border-radius: 999px;
+      padding: 17px 27px;
+      background: var(--gold);
+      color: #241729;
+      font-weight: 800;
+      margin-top: 16px;
+      box-shadow: 0 10px 35px #ffd78820;
+      transition: transform .2s;
+    }
+
+.celebrate:hover { transform: translateY(-3px); }
+
+button:focus-visible {
+      outline: 3px solid #fff;
+      outline-offset: 5px;
+    }
+
+.letter {
+      margin: 25px 0 55px;
+      padding: clamp(25px, 5vw, 50px);
+      background: #ffffff08;
+      border: 1px solid #ffffff20;
+      border-radius: 24px;
+      text-align: center;
+    }
+
+.letter h2 {
+      color: var(--gold);
+      font-size: 2rem;
+      margin-top: 0;
+    }
+
+.letter p {
+      max-width: 680px;
+      margin: auto;
+      line-height: 1.9;
+      color: var(--muted);
+    }
+
+.section-heading {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 15px;
+      flex-wrap: wrap;
+      margin-bottom: 22px;
+    }
+
+.section-heading h2 { margin: 0; font-size: 2rem; }
+    .section-heading p { color: var(--muted); }
+
+.gallery {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+.photo {
+      padding: 10px 10px 18px;
+      background: #fff7e8;
+      color: #382a43;
+      border: 0;
+      border-radius: 6px;
+      box-shadow: 0 12px 30px #0003;
+      transition: transform .25s;
+    }
+
+.photo:nth-child(even) { transform: rotate(2deg); }
+    .photo:nth-child(odd) { transform: rotate(-2deg); }
+
+.photo:hover {
+      transform: rotate(0) translateY(-6px);
+    }
+
+.photo img {
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      border-radius: 3px;
+      background: #ddd;
+    }
+
+.photo span {
+      display: block;
+      padding-top: 15px;
+      font-size: .95rem;
+      font-weight: 650;
+    }
+
+footer {
+      text-align: center;
+      padding: 65px 15px 35px;
+      color: var(--muted);
+    }
+
+dialog {
+      border: 1px solid #ffffff30;
+      border-radius: 24px;
+      background: #21182f;
+      color: white;
+      padding: 28px;
+      width: min(520px, 90vw);
+      max-height: 90vh;
+      text-align: center;
+    }
+
+dialog::backdrop {
+      background: #080510dc;
+      backdrop-filter: blur(8px);
+    }
+
+dialog h2 { color: var(--gold); }
+    dialog p { line-height: 1.8; color: var(--muted); }
+    .cake { font-size: 4rem; }
+
+#lightbox {
+      width: min(850px, 95vw);
+      padding: 16px;
+    }
+
+#fullPhoto {
+      display: block;
+      max-width: 100%;
+      max-height: 70vh;
+      margin: auto;
+      object-fit: contain;
+      border-radius: 12px;
+    }
+
+.close {
+      border: 1px solid #ffffff40;
+      background: transparent;
+      color: #fff;
+      border-radius: 999px;
+      padding: 10px 20px;
+      margin-top: 18px;
+    }
+
+.confetti {
+      position: fixed;
+      top: -25px;
+      width: 9px;
+      height: 15px;
+      pointer-events: none;
+      z-index: 10;
+      animation: fall var(--duration) linear forwards;
+    }
+
+@keyframes fall {
+      to {
+        transform: translate(var(--drift), 110vh) rotate(720deg);
+        opacity: 0;
+      }
+    }
+
+@media (max-width: 700px) {
+      .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 35px;
+        padding-top: 40px;
+      }
+
+.intro { margin-inline: auto; }
+      .portrait { width: min(330px, 85%); margin: auto; }
+      .gallery { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+      .section-heading { justify-content: center; text-align: center; }
+    }
+
+@media (max-width: 380px) {
+      .gallery { grid-template-columns: 1fr; }
+    }
+
+@media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <header class="hero">
+      <div>
+        <p class="eyebrow">A little surprise for a great friend</p>
+        <h1>Happy Birthday,<span>Nikhil!</span></h1>
+        <p class="intro">
+          Here’s to more laughs, bigger dreams, and unforgettable memories.
+          Life is better with a friend like you. Today is all yours! ✨
+        </p>
+        <button class="celebrate" id="surpriseButton">
+          Open your birthday surprise 🎁
+        </button>
+      </div>
+
+<div class="portrait">
+        <img id="heroPhoto" alt="Birthday portrait" fetchpriority="high">
+        <div class="badge">The birthday legend 👑</div>
+      </div>
+    </header>
+
+<section class="letter" aria-labelledby="wishTitle">
+      <h2 id="wishTitle">To my awesome friend 🥂</h2>
+      <p>
+        Happy Birthday, Nikhil! May this year bring you happiness that stays,
+        opportunities that excite you, and the courage to chase every dream.
+        Keep being yourself, keep smiling, and never forget how much
+        you mean to the people around you.
+        Here’s to another amazing chapter!
+      </p>
+    </section>
+
+<section aria-labelledby="galleryTitle">
+      <div class="section-heading">
+        <h2 id="galleryTitle">Your photo wall 📸</h2>
+        <p>Five photos • Tap any photo to enlarge</p>
+      </div>
+      <div class="gallery" id="gallery"></div>
+    </section>
+
+<footer>
+      Made with friendship, good wishes, and a little bit of code. ❤️
+      <br><br>
+      Happy Birthday, Nikhil!
+    </footer>
+  </main>
+
+<dialog id="surprise" aria-labelledby="surpriseTitle">
+    <div class="cake" aria-hidden="true">🎂</div>
+    <h2 id="surpriseTitle">Make a wish, Nikhil!</h2>
+    <p>
+      May your cake be sweet, your worries be small, and your dreams be huge.
+      Thanks for being such an amazing friend!
+    </p>
+    <p><strong>Now… where’s the birthday party? 😎🎉</strong></p>
+    <button class="celebrate" id="partyButton">Let’s celebrate! 🎊</button>
+    <br>
+    <button class="close" id="closeSurprise">Close</button>
+  </dialog>
+
+<dialog id="lightbox" aria-label="Enlarged photo">
+    <img id="fullPhoto" alt="">
+    <button class="close" id="closePhoto">Close photo</button>
+  </dialog>
+
+<script>
+    const base =
+      "https://d3p662obnq9uz2.cloudfront.net/chat-uploads/chat/user/" +
+      "6ab53260a0ab512c0fe8f9a8/6ab532a2d1be75a8c945e68e/";
+
+const photos = [
+      {
+        file: "99c5842d-photo_2026-08-21_19-09-31.jpg",
+        caption: "Birthday legend 👑",
+        alt: "Portrait in a black T-shirt"
+      },
+      {
+        file: "2f410508-IMG_3531.JPG",
+        caption: "Good days, great vibes 🌿",
+        alt: "Seated outdoors beside a tree"
+      },
+      {
+        file: "a3102a54-IMG_3579.JPG",
+        caption: "A little evening magic ✨",
+        alt: "Evening photo wearing a cap"
+      },
+      {
+        file: "f97ed5dd-IMG_3530.JPG",
+        caption: "Stay effortlessly cool 😎",
+        alt: "Outdoor photo wearing sunglasses"
+      },
+      {
+        file: "a6364799-IMG-20260729-WA0112.jpg",
+        caption: "Here’s to your next chapter 💫",
+        alt: "Standing beside greenery in the evening"
+      }
+    ];
+
+const gallery = document.getElementById("gallery");
+    const lightbox = document.getElementById("lightbox");
+    const fullPhoto = document.getElementById("fullPhoto");
+    const surprise = document.getElementById("surprise");
+
+document.getElementById("heroPhoto").src = base + photos[0].file;
+
+photos.forEach((photo) => {
+      const button = document.createElement("button");
+      button.className = "photo";
+      button.setAttribute("aria-label", "Enlarge: " + photo.alt);
+
+const image = document.createElement("img");
+      image.src = base + photo.file;
+      image.alt = photo.alt;
+      image.loading = "lazy";
+
+const caption = document.createElement("span");
+      caption.textContent = photo.caption;
+
+button.append(image, caption);
+      gallery.appendChild(button);
+
+button.addEventListener("click", () => {
+        fullPhoto.src = image.src;
+        fullPhoto.alt = photo.alt;
+        lightbox.showModal();
+      });
+    });
+
+function launchConfetti() {
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        return;
+      }
+
+// Remove any previous burst before creating another.
+      document.querySelectorAll(".confetti").forEach(piece => piece.remove());
+
+const colors = ["#ffd788", "#ff92ad", "#b994ff", "#7de2d1", "#ffffff"];
+
+// Append inside an open dialog so confetti appears above its backdrop.
+      const host = document.querySelector("dialog[open]") || document.body;
+
+for (let i = 0; i < 90; i++) {
+        const piece = document.createElement("i");
+        piece.className = "confetti";
+        piece.setAttribute("aria-hidden", "true");
+        piece.style.left = Math.random() * 100 + "vw";
+        piece.style.background = colors[i % colors.length];
+        piece.style.setProperty("--duration", 2 + Math.random() * 2 + "s");
+        piece.style.setProperty("--drift", (Math.random() - .5) * 220 + "px");
+
+host.appendChild(piece);
+        setTimeout(() => piece.remove(), 4200);
+      }
+    }
+
+document.getElementById("surpriseButton").addEventListener("click", () => {
+      surprise.showModal();
+      launchConfetti();
+    });
+
+document.getElementById("partyButton")
+      .addEventListener("click", launchConfetti);
+
+document.getElementById("closeSurprise")
+      .addEventListener("click", () => surprise.close());
+
+document.getElementById("closePhoto")
+      .addEventListener("click", () => lightbox.close());
+  </script>
+</body>
+</html>

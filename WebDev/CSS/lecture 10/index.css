@@ -1,0 +1,81 @@
+h1 {
+  color: tomato;
+  font-family: "Bungee Tint";
+}
+h2 {
+  color: tomato;
+  font-family: "Bungee Tint";
+}
+h3 {
+  color: tomato;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+h4 {
+  color: tomato;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+.bungee-tint-regular {
+  font-family: "Bungee Tint", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.black-ops-one-regular {
+  font-family: "Black Ops One", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+#vikash {
+  font-size: 100px;
+}
+p {
+  font-size: 50px;
+  font-weight: normal;
+}
+#bhai {
+      font-style: italic;
+}
+em{
+  font-size: 500px;
+}
+p{
+  word-spacing: 30px;
+  letter-spacing: -1px;
+  text-
+}
+#nikhil{
+  text-align: center;
+}
+
+p{
+  text-align: center;
+  border: 3px solid darkred;
+  text-decoration: underline dotted 2px;
+  
+}
+p{
+  text-transform: capitalize;
+  text-transform: lowercase;
+  text-transform: inherit;
+  text-indent: 30px;
+}
+p{
+  text-shadow: 1px 1px 10px red;    .black-ops-one-regular0
+}
+
+/* p{
+  text-decoration: dashed;
+  text-decoration: overline;
+} */
+
+p{
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+/* #color{
+  /* /* color: green;
+  color: #000; */
+ /*color: rgba(rgb(255, 0, 0), rgba(0, 128, 0, 0.805), rgba(0, 0, 255, 0.849), alpha); */
+ /* color: red hsl(359%, 100%, 10%); */
+
+} */

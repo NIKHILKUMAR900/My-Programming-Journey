@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table</title>
+    <style>
+        table,
+        tr,
+        td,
+        th,
+        tfoot {
+            border: 1px solid black;
+            border-collapse: collapse;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        <h1>Table box</h1>
+        <table border="1">
+            <tr>
+                <td>1</td>
+                <td>2</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>4</td>
+            </tr>
+        </table>
+        <thead>
+            <h2>Student Scores</h2>
+            <table>
+                <tr>
+                    <th>Student/Subject</th>
+                    <th>Maths</th>
+                    <th>Hindi</th>
+                    <th>English</th>
+                    <th>Science</th>
+                </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Nikhil</td>
+                <td>90</td>
+                <td>60</td>
+                <td>70</td>
+                <td>80</td>
+            </tr>
+            <tr>
+                <td>Anu</td>
+                <td>80</td>
+                <td>45</td>
+                <td>54</td>
+                <td>85</td>
+            </tr>
+            <tr>
+                <td>Sumit</td>
+                <td>48</td>
+                <td>84</td>
+                <td>57</td>
+                <td>39</td>
+            </tr>
+            <tr>
+                <td>Arun</td>
+                <td>54</td>
+                <td>48</td>
+                <td>32</td>
+                <td>12</td>
+            </tr>
+        </tbody>
+
+        <caption>Student Scores</caption>
+        </table>
+        <tfoot>
+            <th>Total</th>
+            <th></th>
+            <th></th>
+            <th></th>
+            <th></th>
+        </tfoot>
+
+    </div>
+    <div>
+        <table>
+                <tr>
+                    <th colspan="2">Averge</th>
+                    <th rowspan="2">Red Eyes</th>
+                </tr>
+                <tr>
+                    <th>Height</th>
+                    <th>Weight</th>
+                </tr>
+                <tr>
+                    <td>Male</td>
+                    <td>1.9</td>
+                    <td>0.003</td>
+                    <td>40%</td>
+                </tr>
+                <tr>
+                    <td>Female</td>
+                    <td>1.9</td>
+                    <td>0.002</td>
+                    <td>43%</td>
+                </tr>
+
+            <caption> A test table with merge cells</caption>
+        </table>
+    </div>
+</body>
+
+</html>
