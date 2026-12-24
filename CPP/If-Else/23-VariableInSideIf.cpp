@@ -14,8 +14,12 @@ int main()
 // if('w') cout<<"Anjali";
 // else cout<<"Babu";
 
-int x = 4, y = 6;
-if(x++ && y++) cout<<x<<endl<<y;
-else cout<<"prem";
+// int x = 4, y = 6;
+// if(x++ && y++) cout<<x<<endl<<y;
+// else cout<<"prem";
+
+int x = 0;
+if(++x) cout<<"Anshika";
+else cout<<"Raja";
 
 } 
