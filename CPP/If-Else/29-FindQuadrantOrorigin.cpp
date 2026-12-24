@@ -10,7 +10,7 @@ int main()
     cin >> y;
 
     if ( x == 0 && y ==0 ){
-        cout<<x<<y<<"Pointer are in origin";
+        cout<<"Pointer are in origin";
     }
     else if( x > 0 && y > 0){
         cout<<"pointer Are In 1st Quadrant";
@@ -26,7 +26,6 @@ int main()
     }
       else if (x == 0)
         cout << "Y-axis";
-
     else
         cout << "X-axis";
 
