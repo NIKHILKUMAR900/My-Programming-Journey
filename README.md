@@ -37,10 +37,6 @@ My-Programming-Journey/
 │   ├── Pointers/
 │   └── DSA/
 │
-├── Python/
-│   ├── Basics/
-│   ├── NumPy/
-│   └── Pandas/
 │
 ├── Projects/
 │
